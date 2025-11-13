@@ -1,16 +1,12 @@
-//importacion de express
+//express con texto plano
 const express = require("express");
-const path = require("path");
 
 const app = express();
 
 app.get("/",(req,res)=>{
-   //responder con un archivo html
-    res.sendFile(path.join(__dirname + "/index.html"));
-
+    res.send("Express con texto plano");
 });
 
-//definir un puerto de salida
 const port = 3009;
 
 app.listen(port, ()=>{
